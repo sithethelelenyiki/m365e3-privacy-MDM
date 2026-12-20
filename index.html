@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="One Person Company privacy statement for corporate-owned Windows devices managed through Microsoft Intune and Windows Autopilot.">
+  <meta name="color-scheme" content="light">
+  <title>One Person — Corporate-Owned Device Privacy Statement</title>
+  <style>
+    :root { color-scheme: only light; --bg:#f5f7fa; --surface:#fff; --text:#202833; --muted:#566477; --line:#dbe2ea; --accent:#165a93; --note:#f1f6fb; --warning:#fff6e5; --warn-line:#a96b16; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main { max-width:850px; margin:40px auto; padding:42px 48px; border:1px solid var(--line); border-radius:12px; background:var(--surface); }
+    header { padding-bottom:24px; border-bottom:1px solid var(--line); }
+    .brand,.subtitle,footer { color:var(--muted); font-size:.9rem; }
+    .brand { margin:0 0 12px; font-weight:600; }
+    h1 { margin:0 0 8px; font-size:clamp(1.85rem,4vw,2.45rem); line-height:1.2; letter-spacing:-.035em; }
+    .subtitle { margin:0; }
+    section { margin-top:29px; }
+    h2 { font-size:1.2rem; line-height:1.4; margin:0 0 12px; letter-spacing:-.015em; }
+    p { margin:0 0 12px; }
+    ul { padding-left:24px; margin:8px 0 15px; }
+    li { padding-left:3px; margin:3px 0; }
+    a { color:var(--accent); text-underline-offset:3px; overflow-wrap:anywhere; }
+    .warning,.notice { padding:15px 18px; border-radius:6px; margin:16px 0; }
+    .warning { background:var(--warning); border-left:4px solid var(--warn-line); }
+    .notice { background:var(--note); border:1px solid var(--line); font-size:.92rem; margin-top:28px; }
+    footer { border-top:1px solid var(--line); margin-top:24px; padding-top:16px; }
+    footer p { margin:0 0 5px; }
+    @media (max-width:600px) { main { margin:0; padding:26px 22px; border:0; border-radius:0; } }
+    @media print { :root { color-scheme:light; --bg:#fff; --surface:#fff; --text:#000; --muted:#444; --line:#bbb; --accent:#000; --note:#fff; --warning:#fff; } body { font-size:11pt; } main { margin:0; padding:0; border:0; max-width:none; } h2 { break-after:avoid; } .notice,.warning { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="brand">One Person · Microsoft 365 E3 Homelab</p>
+    <h1>Corporate-Owned Device Privacy Statement</h1>
+    <p class="subtitle">Windows Corporate-Owned Devices · Microsoft Intune · Windows Autopilot</p>
+  </header>
+  <section>
+    <h2>1. Purpose</h2>
+    <p>This homelab uses Microsoft Intune, Microsoft Entra ID and Windows Autopilot to provision, configure, secure and manage corporate-owned Windows devices for testing and demonstration purposes.</p>
+    <p>One Person Company acts as a Managed Service Provider (MSP), responsible for managing corporate endpoints and protecting organisational information on behalf of its simulated clients, including Harbourline Group.</p>
+    <p>Corporate-owned devices are subject to full Mobile Device Management (MDM) and are primarily intended for authorised organisational activities.</p>
+  </section>
+  <section>
+    <h2>2. Information administrators may access</h2>
+    <p>Depending on the device configuration, enrolment method and enabled management capabilities, authorised administrators may access information such as:</p>
+    <ul>
+      <li>Device name, model, manufacturer and serial number.</li>
+      <li>Operating system version and hardware specifications.</li>
+      <li>Device identifiers, ownership and enrolment information.</li>
+      <li>Assigned users and organisational account details.</li>
+      <li>Installed applications, including applications not deployed by the organisation.</li>
+      <li>Application installation and deployment status.</li>
+      <li>Device security and compliance information.</li>
+      <li>Antivirus, firewall and disk encryption status.</li>
+      <li>Windows Update and patch installation status.</li>
+      <li>Device performance, storage and diagnostic information.</li>
+      <li>Device synchronisation and management activity.</li>
+      <li>Authentication and security-related events.</li>
+      <li>Network and device location information, where supported and enabled.</li>
+    </ul>
+    <p>Additional diagnostic capabilities may provide access to file names, file paths, running processes, registry entries, certificates and Windows event logs.</p>
+    <p>Access to this information is intended for device administration, troubleshooting, security and authorised homelab activities.</p>
+  </section>
+  <section>
+    <h2>3. Personal information and privacy</h2>
+    <p>Enrolling a Windows device into Microsoft Intune does not automatically provide administrators with unrestricted access to personal information.</p>
+    <p>Ordinary Intune device management does not directly expose:</p>
+    <ul>
+      <li>Personal email or private message contents.</li>
+      <li>Personal account passwords.</li>
+      <li>Personal photographs and videos.</li>
+      <li>The contents of personal documents.</li>
+      <li>Personal browsing history.</li>
+      <li>Personal calendar entries and contacts.</li>
+    </ul>
+    <p>However, corporate-owned devices provide administrators with broader management capabilities than personally owned devices. Administrative scripts, security tools, diagnostic services and authorised remote support may provide additional access to device information.</p>
+    <p>Users should avoid storing sensitive personal information or conducting confidential personal activities on corporate-owned devices.</p>
+    <p>Corporate device management is intended to support operational security and IT administration, rather than unnecessary personal surveillance.</p>
+  </section>
+  <section>
+    <h2>4. Device management and administrative control</h2>
+    <p>Corporate-owned Windows devices may be subject to centrally managed configurations and administrative actions, including:</p>
+    <ul>
+      <li>Automatic Windows provisioning through Windows Autopilot.</li>
+      <li>Microsoft Entra ID device joining.</li>
+      <li>Automatic application installation, configuration and removal.</li>
+      <li>Department-specific software deployment.</li>
+      <li>Windows security and configuration policies.</li>
+      <li>BitLocker disk encryption.</li>
+      <li>Microsoft Defender and endpoint security configurations.</li>
+      <li>Windows Firewall configurations.</li>
+      <li>Windows Update management.</li>
+      <li>Local administrator account restrictions.</li>
+      <li>Authentication and Windows Hello for Business requirements.</li>
+      <li>Device compliance policies.</li>
+      <li>Conditional Access requirements.</li>
+      <li>Remote diagnostic and troubleshooting actions.</li>
+      <li>Device restart, reset, retirement and remote wipe.</li>
+    </ul>
+    <p>These controls may be applied automatically without requiring individual user approval for each configuration change.</p>
+    <p class="warning"><strong>Important:</strong> Corporate-owned devices may be remotely reset or fully wiped. Depending on the action performed, this may permanently remove organisational and personal information, installed applications, user accounts and locally stored files.</p>
+    <p>Users should not rely on corporate-owned devices as the sole storage location for personal information.</p>
+  </section>
+  <section>
+    <h2>5. User responsibilities</h2>
+    <p>Users of corporate-owned devices should:</p>
+    <ul>
+      <li>Use their assigned organisational account.</li>
+      <li>Protect their authentication credentials.</li>
+      <li>Follow organisational security requirements.</li>
+      <li>Avoid installing unauthorised software.</li>
+      <li>Avoid attempting to bypass or disable management and security controls.</li>
+      <li>Allow required applications and security updates to install.</li>
+      <li>Store organisational information in approved storage locations.</li>
+      <li>Report suspected security incidents, device loss or theft promptly.</li>
+      <li>Return assigned equipment when requested.</li>
+      <li>Follow instructions provided by authorised IT administrators.</li>
+    </ul>
+    <p>Users should not attempt to remove corporate management configurations without authorisation.</p>
+  </section>
+  <section>
+    <h2>6. Purpose and retention of information</h2>
+    <p>Device and user-related information may be processed for the following purposes:</p>
+    <ul>
+      <li>Device provisioning and employee onboarding.</li>
+      <li>Application deployment and configuration.</li>
+      <li>Technical support and troubleshooting.</li>
+      <li>Endpoint security and compliance testing.</li>
+      <li>Identity and access management.</li>
+      <li>Security incident investigation.</li>
+      <li>Asset and device lifecycle management.</li>
+      <li>Employee offboarding and device reassignment.</li>
+      <li>Learning and demonstrating Microsoft enterprise administration capabilities.</li>
+    </ul>
+    <p>Information should be retained only for as long as reasonably necessary to support these purposes, subject to applicable Microsoft service retention settings.</p>
+    <p>Device records may be removed when a test device is retired, reassigned, wiped or when the homelab environment is reset.</p>
+    <p>Administrative access should be restricted to authorised individuals with appropriate permissions.</p>
+  </section>
+  <section>
+    <h2>7. Contact</h2>
+    <p>For questions about this statement, corporate device management, enrolment or technical support, contact:</p>
+    <p><a href="mailto:sithethelele@m365e3tial.onmicrosoft.com">sithethelele@m365e3tial.onmicrosoft.com</a></p>
+    <p><strong>Managed Service Provider:</strong> One Person Company<br>
+    <strong>Demonstration Client:</strong> Harbourline Group</p>
+  </section>
+  <aside class="notice" aria-label="Homelab notice"><strong>Homelab notice:</strong> This statement is an informational template for a Microsoft 365 E3 homelab simulating enterprise device management and Managed Service Provider operations. It is not legal advice or a legally reviewed privacy policy. Management capabilities described in this statement may include planned or optional configurations that are not currently enabled. Review and update this statement to reflect the actual policies, management methods and data handling practices used within the tenant before publication.</aside>
+  <footer>
+    <p>One Person · Microsoft 365 E3 Homelab</p>
+    <p><a href="https://sithethelelenyiki.github.io/m365e3-privacy/">BYOD Privacy Statement</a></p>
+  </footer>
+</main>
+</body>
+</html>
